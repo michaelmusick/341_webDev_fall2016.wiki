@@ -1,5 +1,5 @@
 ## Week 1.1
-(Due Midnight before the next class) 
+(Due Midnight 9/5) 
 _(Please Note: Usually HW will be due Midnight)_
 
 * SET UP:
