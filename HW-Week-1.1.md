@@ -35,4 +35,4 @@ and [Browsers.](http://www.telegraph.co.uk/technology/microsoft/11577364/Web-bro
 
 ### Add Your Homework
 _(If it will not let you save. Wait and try again later. It most likely means someone else is actively saving/editing at that moment.)_
-* Michael Musick -- [HW 1.1](https://michaelmusick.github.io/341/week1/HW-1.1) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
+* Michael Musick -- [HW 1.1](https://github.com/michaelmusick/341_webDev/tree/master/class_1.1) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
