@@ -1,3 +1,4 @@
 
-*Place your name, and a link to your blog/README.md and to your HTML site*
+* Place your name, and a link to your blog/README.md and to your HTML site *
+
 Michael Musick -- [git blog](https://github.com/michaelmusick/michaelmusick.github.io/blob/master/class-1-2/README.md) -- 
