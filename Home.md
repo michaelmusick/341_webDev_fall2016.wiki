@@ -1,1 +1,8 @@
 Welcome to the 341_webDev wiki!
+
+### Homework
+- Homework will be due by Sunday at Midnight following the week of class. (Unless otherwise stated).
+- [Homework Guidelines](Homework Guidelines)
+
+### Resources
+_Feel free to add resources for the class here_
