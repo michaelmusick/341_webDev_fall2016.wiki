@@ -13,3 +13,4 @@ In addition, you should make a blog entry in the same directory (this will be a 
 -   Madison Flaget -- [git blog](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/) -- [HTML Poem](https://madisonflaget.github.io/class-1-2/)
 -   McKenna Munden -- [git blog](https://github.com/mckennamunden/mckennamunden.github.io/tree/master/class-1-2) -- [HTML Poem] (https://mckennamunden.github.io/class-1-2/index.html)
 -   Josh Kornish -- [git blog] (https://github.com/tufaclimbing/tufaclimbing.github.io)  --[HTML Poem] (tufaclimbing.github.io/class1-2)
+-   Justin Reichert -- [git blog](https://github.com/absenteer/absenteer.github.io/blob/master/README.md) -- [Poem Page](https://absenteer.github.io/341/1-2/)
