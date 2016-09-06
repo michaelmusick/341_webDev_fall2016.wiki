@@ -1,6 +1,13 @@
+# HW WEEK 1.2
+
+## Copy a Poem
+
+Find a poem and copy it into an `index.html` file so that it displays correctly with line breaks, headings, etc.
+
+In addition, you should make a blog entry in the same directory (this will be a `README.md` file). Please discuss any challanges, successes or findings.
 
 **Place your name, and a link to your blog/README.md and to your HTML site**
 
-- Michael Musick -- [git blog](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/341/week1) -- [Poem Page](https://michaelmusick.github.io/341/week1/)
-- Madison Flaget -- [git blog](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/README.md) -- [HTML Poem](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/index.html)
-- McKenna Munden -- [git blog](https://github.com/mckennamunden/mckennamunden.github.io) -- [HTML Poem] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/class-1-2/index.html)
+-   Michael Musick -- [git blog](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/341/week1) -- [Poem Page](https://michaelmusick.github.io/341/week1/)
+-   Madison Flaget -- [git blog](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/README.md) -- [HTML Poem](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/index.html)
+-   McKenna Munden -- [git blog](https://github.com/mckennamunden/mckennamunden.github.io) -- [HTML Poem] (<https://github.com/mckennamunden/mckennamunden.github.io/blob/master/class-1-2/index.html>)
