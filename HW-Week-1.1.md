@@ -38,4 +38,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Michael Musick -- [HW 1.1](https://github.com/michaelmusick/341_webDev/tree/master/class_1.1) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
 
 ### Hey I Hope I Did this Right
-[Dan Cook's 1.1 assignment](https://danandcook.github.io/class-1-2/README.md)
+[yo this link is broken don't click yet](https://danandcook.github.io/class-1-1/README.md)
