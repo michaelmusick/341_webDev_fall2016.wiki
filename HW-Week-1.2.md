@@ -3,6 +3,7 @@
 ## Copy a Poem
 
 Find a poem and copy it into an `index.html` file so that it displays correctly with line breaks, headings, etc.
+This should be accomplished with the appropriate tags `<h1>, <h2>, <p>, <\br>, etc`
 
 In addition, you should make a blog entry in the same directory (this will be a `README.md` file). Please discuss any challanges, successes or findings.
 
