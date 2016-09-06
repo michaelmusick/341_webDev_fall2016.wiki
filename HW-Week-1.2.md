@@ -10,6 +10,6 @@ In addition, you should make a blog entry in the same directory (this will be a 
 **Place your name, and a link to your blog/README.md and to your HTML site**
 
 -   Michael Musick -- [git blog](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/341/week1) -- [Poem Page](https://michaelmusick.github.io/341/week1/)
--   Madison Flaget -- [git blog](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/README.md) -- [HTML Poem](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/index.html)
+-   Madison Flaget -- [git blog](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-1-2/) -- [HTML Poem](https://madisonflaget.github.io/class-1-2/)
 -   McKenna Munden -- [git blog](https://github.com/mckennamunden/mckennamunden.github.io/tree/master/class-1-2) -- [HTML Poem] (https://mckennamunden.github.io/class-1-2/index.html)
 -   Josh Kornish -- [git blog] (https://github.com/tufaclimbing/tufaclimbing.github.io)  --[HTML Poem] (https://tufaclimbing.github.io/class1-2/poem12_format_jk)
