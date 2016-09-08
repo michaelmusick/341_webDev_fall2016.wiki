@@ -40,3 +40,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 ### Hey I Hope I Did this Right
     Not sure if this is the correct spot to post though
 [Dan Cook's Homework 1-1](https://danandcook.github.io/class-1-1/)
+[CJ Morrison's Homework 1-1](CharlesMorrison.github.io/index.html/)
