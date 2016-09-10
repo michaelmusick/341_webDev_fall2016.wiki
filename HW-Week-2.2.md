@@ -13,3 +13,5 @@
 In addition, you should make a blog entry in the same directory (this will be a `README.md` file). Please discuss any challenges, successes or findings.
 
 **Place your name, and a link to your blog/README.md and to your HTML site**
+
+Madison Flaget - [HTML Page](https://github.com/madisonflaget/madisonflaget.github.io/tree/master/class-2-2) -- [blog post](https://github.com/madisonflaget/madisonflaget.github.io/blob/master/class-2-2/README.md)
