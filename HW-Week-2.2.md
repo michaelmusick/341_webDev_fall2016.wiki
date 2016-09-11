@@ -18,4 +18,4 @@ Madison Flaget - [HTML Page](https://github.com/madisonflaget/madisonflaget.gith
 
 McKenna Munden - [HTML Page](https://mckennamunden.github.io/class-2-2/index.html) -- [blog post](https://github.com/mckennamunden/mckennamunden.github.io/blob/master/class-2-2/README.md)
 
-Josh Kornish -- [HTML Page] (https://tufaclimbing.github.io/hw-2-2/index.html)-- [Blog Post] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-2-2) 
+Josh Kornish -- [HTML Page] (https://tufaclimbing.github.io/hw-2-2/index.html) -- [Blog Post] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-2-2) 
