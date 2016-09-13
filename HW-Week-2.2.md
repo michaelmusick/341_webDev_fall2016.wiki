@@ -20,4 +20,4 @@ McKenna Munden - [HTML Page](https://mckennamunden.github.io/class-2-2/index.htm
 
 Josh Kornish -- [HTML Page] (https://tufaclimbing.github.io/hw-2-2/index.html) -- [Blog Post] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-2-2) 
 
-Berit Mondale-- [HTML PAGE] (https://beritclaire.github.io/HW3/index.html)--
+Berit Mondale-- [HTML PAGE] (https://beritclaire.github.io/HW3/index.html)--(blog)--https://github.com/beritclaire.github.io/HW3/README.md)
