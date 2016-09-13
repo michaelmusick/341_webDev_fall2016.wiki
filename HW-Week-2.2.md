@@ -16,7 +16,7 @@ In addition, you should make a blog entry in the same directory (this will be a 
 
 Madison Flaget - [HTML Page](https://madisonflaget.github.io/class-2-2/) -- [blog post](https://github.com/madisonflaget/madisonflaget.github.io/tree/master/class-2-2/)
 
-McKenna Munden - [HTML Page](https://mckennamunden.github.io/class-2-2/index.html) -- [blog post](https://github.com/mckennamunden/mckennamunden.github.io/blob/master/class-2-2/README.md)
+McKenna Munden - [HTML Page](https://https://mckennamunden.github.io/class-2-2) -- [blog post](https://github.com/mckennamunden/mckennamunden.github.io/blob/master/class-2-2/README.md)
 
 Josh Kornish -- [HTML Page] (https://tufaclimbing.github.io/hw-2-2/index.html) -- [Blog Post] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-2-2) 
 
