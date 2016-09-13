@@ -14,7 +14,7 @@ In addition, you should make a blog entry in the same directory (this will be a 
 
 **Place your name, and a link to your blog/README.md and to your HTML site**
 
-Madison Flaget - [HTML Page](https://madisonflaget.github.io/class-2-2/) -- [blog post](https://madisonflaget.github.io/tree/master/class-2-2/)
+Madison Flaget - [HTML Page](https://madisonflaget.github.io/class-2-2/) -- [blog post](https://github.com/madisonflaget/madisonflaget.github.io/tree/master/class-2-2/)
 
 McKenna Munden - [HTML Page](https://mckennamunden.github.io/class-2-2/index.html) -- [blog post](https://github.com/mckennamunden/mckennamunden.github.io/blob/master/class-2-2/README.md)
 
