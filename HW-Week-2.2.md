@@ -20,6 +20,6 @@ McKenna Munden - [HTML Page](https://mckennamunden.github.io/class-2-2/index.htm
 
 Josh Kornish -- [HTML Page] (https://tufaclimbing.github.io/hw-2-2/index.html) -- [Blog Post] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-2-2) 
 
-Berit Mondale-- [HTML PAGE] (https://beritclaire.github.io/HW3/index.html)--[Blog Post](https://github.com/beritclaire/beritclaire.github.io/blob/master/HW3/README.md)
+Berit Mondale-- [HTML PAGE] (https://beritclaire.github.io/HW3/index.html)--[Blog Post](https://github.com/beritclaire/beritclaire.github.io/tree/master/HW3)
 
 Daniel Cook -- [HTML Page] (https://danandcook.github.io/class-2-1/) -- [blog post] (https://github.com/danandcook/danandcook.github.io/blob/master/class-2-1/README.md)
