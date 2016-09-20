@@ -17,4 +17,4 @@ In addition, you should make a blog entry in the same directory (this will be a 
 - Berit Mondale --  [Git Blog](https://github.com/beritclaire/beritclaire.github.io/blob/master/README.md)--[poem](https://beritclaire.github.io/hw2/index.html)
 - CJ Morrison --[git blog](https://github.com/CharlesMorrison/CharlesMorrison.github.io/tree/master/Homework-1-2) -- [Html Poem] (https://charlesmorrison.github.io/Homework-1-2/)
 - Dan Cook -- [git blog](https://github.com/danandcook/danandcook.github.io/blob/master/class-1-2/README.md) -- [Poem Page](https://danandcook.github.io/class-1-2/)
-- Colby Lorch --[git blog](https://github.com/ColbyJackL/MART341/tree/master/Week1.2) -- [Html Poem] (https://colbyjackl.github.io/MART341/Week1.2/)
+- Colby Lorch --[git blog](https://github.com/ColbyJackL/MART341.github.io/blob/master/Week1.2/ReadMe.md) -- [Html Poem] (ColbyJackL.github.io/341/1-2/PoemAssignment.html)
