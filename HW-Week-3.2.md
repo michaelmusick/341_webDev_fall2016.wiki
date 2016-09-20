@@ -32,7 +32,8 @@
 ## Homework Submissions
 In addition, you should make a blog entry in the same directory (this will be a `README.md` file). Please discuss any challenges, successes or findings.
 
-**Place your name, and a link to your blog/README.md and to your HTML site**
+**Place your name, and a link to your blog/README.md and to your HTML site** <br />
+-- Madison Flaget - [HTML Page] (https://madisonflaget.github.io/Hmwk_3.2/) - [Blog Post] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/Hmwk_3.2/) <br />
 **Josh Kornish--[blog post](https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-3-2)[Website](https://tufaclimbing.github.io/hw-3-2/index.html)
---**Berit Mondale-[blog post](https://github.com/beritclaire/beritclaire.github.io)--[site](https://github.com/beritclaire/beritclaire.github.io/blob/master/hw%203.3/index.html)
+--**Berit Mondale-[blog post](https://github.com/beritclaire/beritclaire.github.io)--[site](https://github.com/beritclaire/beritclaire.github.io/blob/master/hw%203.3/index.html) 
 -- McKenna Munden- 
