@@ -33,3 +33,4 @@
 In addition, you should make a blog entry in the same directory (this will be a `README.md` file). Please discuss any challenges, successes or findings.
 
 **Place your name, and a link to your blog/README.md and to your HTML site**
+Josh Kornish -- [blog post](https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-3-2)--[Website](tufaclimbing.github.io/hw-3-2/index.html)
