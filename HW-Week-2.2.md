@@ -24,4 +24,4 @@ Berit Mondale-- [HTML PAGE] (https://beritclaire.github.io/HW3/index.html)--[Blo
 
 Daniel Cook -- [HTML Page] (https://danandcook.github.io/class-2-1/) -- [blog post] (https://github.com/danandcook/danandcook.github.io/blob/master/class-2-1/README.md)
 
-Colby Lorch -- [HTML Page] (ColbyJackL.github.io/341_WebDev/HW_2-2/) -- [blog post] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/341_WebDev/HW_2-2)
+Colby Lorch -- [HTML Page] (https://ColbyJackL.github.io/341_WebDev/HW_2-2/) -- [blog post] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/341_WebDev/HW_2-2)
