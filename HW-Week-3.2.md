@@ -37,3 +37,4 @@ In addition, you should make a blog entry in the same directory (this will be a 
 -- McKenna Munden - [HTML Page] (https://mckennamunden.github.io/class-3-2/) - [Blog Post] (https://github.com/mckennamunden/mckennamunden.github.io/tree/master/class-3-2) <br />
 -- Josh Kornish--[blog post](https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/hw-3-2)[Website](https://tufaclimbing.github.io/hw-3-2/index.html) <br />
 -- Berit Mondale-[blog post](https://github.com/beritclaire/beritclaire.github.io)--[site](https://github.com/beritclaire/beritclaire.github.io/blob/master/hw%203.3/index.html) <br />
+-- Dan Cook - [HTML Page] (https://danandcook.github.io/class-3/) - [Blog Post] (https://github.com/danandcook/danandcook.github.io/blob/master/class-3/README.md) <br />
