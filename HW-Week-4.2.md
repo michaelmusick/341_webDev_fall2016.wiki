@@ -60,3 +60,5 @@ In addition, you should make a blog entry in the same directory (this will be a 
 
 ## Homework Submissions
 **Place your name, and a link to your blog/README.md and to your site page**
+
+-- Madison Flaget -- [HTML Page] (https://madisonflaget.github.io/Hmwk_4.2/) - [Blog Post] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/Hmwk_4.2/)
