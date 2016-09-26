@@ -63,3 +63,4 @@ In addition, you should make a blog entry in the same directory (this will be a 
 
 -- Madison Flaget -- [HTML Page] (https://madisonflaget.github.io/Hmwk_4.2/) - [Blog Post] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/Hmwk_4.2/)
 <br />
+-- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/class-4-2/) - [Blog Post] (https://github.com/mckennamunden/mckennamunden.github.io/tree/master/class-4-2)
