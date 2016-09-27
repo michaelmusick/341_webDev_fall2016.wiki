@@ -67,3 +67,6 @@ In addition, you should make a blog entry in the same directory (this will be a 
 
 -- Dan Cook -- [HTML Page] (https://danandcook.github.io/class-4/) - [Blog Post]
 (https://github.com/danandcook/danandcook.github.io/tree/master/class-4)
+
+-- Josh -- [HTML Page] (https://tufaclimbing.github.io/css_page_4-2/) - [Blog Post]
+(https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/css_page_4-2)
