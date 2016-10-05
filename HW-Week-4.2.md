@@ -70,3 +70,4 @@ In addition, you should make a blog entry in the same directory (this will be a 
 
 -- Josh -- [HTML Page] (https://tufaclimbing.github.io/css_page_4-2/) - [Blog Post]
 (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/css_page_4-2)
+--Berit--[HTML page] (https://beritclaire.github.io/hw4.2/index.html)-
