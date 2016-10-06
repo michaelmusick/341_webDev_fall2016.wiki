@@ -72,3 +72,5 @@ In addition, you should make a blog entry in the same directory (this will be a 
 (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/css_page_4-2)
 
 --Berit--[HTML page] (https://beritclaire.github.io/hw4.2/index.html)-
+
+-- Colby Lorch -- [HTML Page] (https://ColbyJackL.github.io/341_WebDev/HW_4-2/) - [Blog Post] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/341_WebDev/HW_4-2)
