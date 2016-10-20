@@ -7,4 +7,4 @@ Welcome to the 341_webDev wiki!
 ### Resources
 _Feel free to add resources for the class here_
 - [Awesome Color Palettes](http://www.awwwards.com/trendy-web-color-palettes-and-material-design-color-schemes-tools.html)
-- 
+- [Chrome Dev Tools](https://developers.google.com/web/tools/chrome-devtools/inspect-styles/shortcuts)
