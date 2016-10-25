@@ -6,3 +6,4 @@ Make sure you copy this directory before you start more work, so that this link 
 
 ## Homework Submissions
 **Place your name, and a link to your blog/README.md and to your site page**
+-- McKenna Munden -- [HTML Page] () - [Blog Post] ()
