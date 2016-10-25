@@ -1,0 +1,8 @@
+# HW-Week-9.1  ---   Mobile Home Page
+
+Please submit links to the first iteration mobile version of Home Page.
+
+Make sure you copy this directory before you start more work, so that this link remains active. Also, this will serve as a iteration point of reference to look back at how website progresses between now and the end of the semester. 
+
+## Homework Submissions
+**Place your name, and a link to your blog/README.md and to your site page**
