@@ -7,5 +7,5 @@ Make sure you copy this directory before you start more work, so that this link 
 ## Homework Submissions
 **Place your name, and a link to your blog/README.md and to your site page**
 
--- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/Website) - [Blog Post] ()
--- Madison -- [HTML page] (https://mckennamunden.github.io/Portfolio) -
+-- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/Website) - [Blog Post] () </ br>
+-- Madison -- [HTML page] (https://mckennamunden.github.io/Portfolio/) </ br>
