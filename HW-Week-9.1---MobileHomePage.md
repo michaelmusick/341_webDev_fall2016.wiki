@@ -7,6 +7,6 @@ Make sure you copy this directory before you start more work, so that this link 
 ## Homework Submissions
 **Place your name, and a link to your blog/README.md and to your site page**
 
--- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/Website) - [Blog Post] () <br/>
+-- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/Website) - [Blog Post] (https://github.com/mckennamunden/mckennamunden.github.io/tree/master/Website) <br/>
 -- Madison -- [HTML page] (https://madisonflaget.github.io/Portfolio) <br/>
 -- Berit -- [HTML page] (https://beritclaire.github.io/Homework 6/Index.html) <br/>
