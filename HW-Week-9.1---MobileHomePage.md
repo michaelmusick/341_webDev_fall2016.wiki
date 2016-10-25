@@ -9,4 +9,4 @@ Make sure you copy this directory before you start more work, so that this link 
 
 -- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/Website) - [Blog Post] () <br/>
 -- Madison -- [HTML page] (https://madisonflaget.github.io/Portfolio) <br/>
--- Berit -- [HTML page] (https://beritclaire.github.io/Homework 6/Index.html) 
+-- Berit -- [HTML page] (https://beritclaire.github.io/Homework 6/Index.html) <br/>
