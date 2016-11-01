@@ -9,6 +9,9 @@ You are free to duplicate the previous site, and assign elements classes from th
 
 Also, remember, that you can customize these frameworks through their self-customization (ie. [foundations customizer](http://foundation.zurb.com/sites/download.html/). You can also overwrite classes in your own css file. 
 
+
+
 ## HW Links
+
 *Please link your site from here*
 - 
