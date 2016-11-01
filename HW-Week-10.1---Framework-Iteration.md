@@ -1,0 +1,14 @@
+# Framework site build
+
+In this weeks assignment, take your content from the previous mobile-build, and "bootstrap" it into a css styling framework. You can work with;
+- [W3.css](http://www.w3schools.com/w3css/)
+- [Twitter Bootstrap](https://v4-alpha.getbootstrap.com)
+- [Zurb Foundations 6](http://foundation.zurb.com)
+
+You are free to duplicate the previous site, and assign elements classes from the framework if your choosing. You are also free to use a template from one of these frameworks, and to repopulate it with your content.
+
+Also, remember, that you can customize these frameworks through their self-customization (ie. [foundations customizer](http://foundation.zurb.com/sites/download.html/). You can also overwrite classes in your own css file. 
+
+## HW Links
+*Please link your site from here*
+- 
