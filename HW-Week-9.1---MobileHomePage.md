@@ -10,4 +10,4 @@ Make sure you copy this directory before you start more work, so that this link 
 -- McKenna Munden -- [HTML Page] (https://mckennamunden.github.io/Website) - [Blog Post] (https://github.com/mckennamunden/mckennamunden.github.io/tree/master/Website) <br/>
 -- Madison -- [HTML page] (https://madisonflaget.github.io/Portfolio) <br/>
 -- Berit -- [HTML page] (https://beritclaire.github.io/Homework 6/Index.html) <br/>
---Josh -- [HTML Page} (https://tufaclimbing.github.io/portfolio_html_css/index.html)
+--Josh -- [HTML Page] (https://tufaclimbing.github.io/portfolio_html_css/index.html)
