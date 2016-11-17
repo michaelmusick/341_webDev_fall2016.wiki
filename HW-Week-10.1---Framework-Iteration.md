@@ -17,4 +17,4 @@ Also, remember, that you can customize these frameworks through their self-custo
 - 
 Josh Kornish -- [Website] (https://tufaclimbing.github.io/portfolio_bootstrap/) // [Blog] (https://github.com/tufaclimbing/tufaclimbing.github.io/tree/master/portfolio_bootstrap) <br>
 McKenna Munden -- [Website] (https://mckennamunden.github.io/Website_2/) // [Blog] (https://github.com/mckennamunden/mckennamunden.github.io/tree/master/Website_2) <br>
-Colby Lorch -- [Website (not 100% complete)] (ColbyJackL.github.io/341_WebDev/HW_10-1/Foundation/) // [Blog] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/341_WebDev/HW_10-1/Foundation) <br>
+Colby Lorch -- [Website (not 100% complete)] (https://ColbyJackL.github.io/341_WebDev/HW_10-1/Foundation/) // [Blog] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/341_WebDev/HW_10-1/Foundation) <br>
