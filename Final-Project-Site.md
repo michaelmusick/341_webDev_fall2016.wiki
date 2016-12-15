@@ -43,5 +43,7 @@ This site should:
     - There is no set length, but it will likely be somewhere in the equivalent of 2-10 single spaced pages. 
 
 SUBMISSIONS
+<br>
 Madison -- [site url] (https://madisonflaget.github.io/) // [site repository - readme and paper included] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/) <br>
+McKenna -- [site url] () // [journal] () // [paper] () //
 
