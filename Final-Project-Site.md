@@ -45,5 +45,5 @@ This site should:
 SUBMISSIONS
 <br>
 Madison -- [site url] (https://madisonflaget.github.io/) // [site repository - readme and paper included] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/) <br>
-McKenna -- [site url] () // [journal] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/Website_2/README2.md) // [paper] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/Website_2/FINALPAPER.md) //
+McKenna -- [site url] () // [code] (https://github.com/mckennamunden/mckennamunden.github.io/tree/master/Website_2) // [journal] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/Website_2/README2.md) // [paper] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/Website_2/FINALPAPER.md) //
 
