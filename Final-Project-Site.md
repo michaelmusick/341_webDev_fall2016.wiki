@@ -41,3 +41,7 @@ This site should:
     - This can be written as a markdown file and stored in your repository like: `LastName_341Final.md`. Or it can be written in word and exported as a `.pdf`.
     - You will likely want to include code snippets or images of your site that you reference within your paper.
     - There is no set length, but it will likely be somewhere in the equivalent of 2-10 single spaced pages. 
+
+SUBMISSIONS
+Madison -- [site url] (https://madisonflaget.github.io/) // [site repository - readme and paper included] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/) <br>
+
