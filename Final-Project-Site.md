@@ -54,4 +54,4 @@ Berit -- [site url] (https://beritclaire.github.io/website%20/)
 
 Colby Lorch -- [site url] (https://colbyjackl.github.io/) // [code and journal] (https://github.com/ColbyJackL/ColbyJackL.github.io) // [paper] (#)
 
-Daniel Cook -- [site url] (https://danandcook.github.io) // [code and journal] (https://github.com/danandcook/danandcook.github.io) // 
+Daniel Cook -- [site url] (https://danandcook.github.io) // [code and journal] (https://github.com/danandcook/danandcook.github.io)
