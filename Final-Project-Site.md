@@ -42,8 +42,8 @@ This site should:
     - You will likely want to include code snippets or images of your site that you reference within your paper.
     - There is no set length, but it will likely be somewhere in the equivalent of 2-10 single spaced pages. 
 
-SUBMISSIONS
-<br>
+# SUBMISSIONS
+
 Madison -- [site url] (https://madisonflaget.github.io/) // [site repository - readme and paper included] (https://github.com/madisonflaget/madisonflaget.github.io/tree/master/) <br>
 
 McKenna -- [site url] (https://mckennamunden.github.io/) // [code and journal] (https://github.com/mckennamunden/mckennamunden.github.io) // [paper] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/Munden_341Final.md) //
