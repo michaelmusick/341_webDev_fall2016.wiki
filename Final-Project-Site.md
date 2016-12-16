@@ -49,3 +49,5 @@ Madison -- [site url] (https://madisonflaget.github.io/) // [site repository - r
 McKenna -- [site url] (https://mckennamunden.github.io/) // [code and journal] (https://github.com/mckennamunden/mckennamunden.github.io) // [paper] (https://github.com/mckennamunden/mckennamunden.github.io/blob/master/Munden_341Final.md) //
 
 Josh -- [site url] (https://josh-kornish-sierra.github.io/) // [code and journal] (https://github.com/josh-kornish-sierra/josh-kornish-sierra.github.io/tree/master/) // [paper] (https://github.com/josh-kornish-sierra/josh-kornish-sierra.github.io/blob/master/Kornish_341Final.md)
+
+Berit -- [site url] (https://beritclaire.github.io/)
