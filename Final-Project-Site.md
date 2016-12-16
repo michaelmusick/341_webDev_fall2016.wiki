@@ -50,4 +50,4 @@ McKenna -- [site url] (https://mckennamunden.github.io/) // [code and journal] (
 
 Josh -- [site url] (https://josh-kornish-sierra.github.io/) // [code and journal] (https://github.com/josh-kornish-sierra/josh-kornish-sierra.github.io/tree/master/) // [paper] (https://github.com/josh-kornish-sierra/josh-kornish-sierra.github.io/blob/master/Kornish_341Final.md)
 
-Berit -- [site url] (https://beritclaire.github.io/)
+Berit -- [site url] (https://beritclaire.github.io/website%20/) 
