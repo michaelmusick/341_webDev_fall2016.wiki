@@ -50,7 +50,7 @@ McKenna -- [site url] (https://mckennamunden.github.io/) // [code and journal] (
 
 Josh -- [site url] (https://josh-kornish-sierra.github.io/) // [code and journal] (https://github.com/josh-kornish-sierra/josh-kornish-sierra.github.io/tree/master/) // [paper] (https://github.com/josh-kornish-sierra/josh-kornish-sierra.github.io/blob/master/Kornish_341Final.md)
 
-Berit -- [site url] (https://beritclaire.github.io/website%20/) 
+Berit -- [site url] (https://beritclaire.github.io/website%20/) // [code and journal] (https://github.com/beritclaire/beritclaire.github.io/tree/master/website%20) /FINAL.md
 
 Colby Lorch -- [site url] (https://colbyjackl.github.io/) // [code and journal] (https://github.com/ColbyJackL/ColbyJackL.github.io) // [paper] (#)
 
